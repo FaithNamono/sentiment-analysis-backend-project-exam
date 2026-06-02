@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "feedback_text": "the lecturer teaches difficult topics and I dont understand anything",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-05-28T12:06:55.273650"
+  },
+  {
+    "id": 2,
+    "feedback_text": "i love the lecturer",
+    "sentiment": 2,
+    "sentiment_label": "Positive",
+    "timestamp": "2026-05-28T12:07:19.833117"
+  },
+  {
+    "id": 3,
+    "feedback_text": "I no longer want to study the data science because I hate the lecturer",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-05-28T12:08:01.456722"
+  },
+  {
+    "id": 4,
+    "feedback_text": "i hate the lecturer",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-05-28T12:08:42.184269"
+  },
+  {
+    "id": 5,
+    "feedback_text": "I hate this new lecturer",
+    "sentiment": 0,
+    "sentiment_label": "Negative",
+    "timestamp": "2026-05-28T12:43:55.214208"
+  },
+  {
+    "id": 6,
+    "feedback_text": "I real want to learn this new subject but I really feel like things are going to be difficult\n",
+    "sentiment": 2,
+    "sentiment_label": "Positive",
+    "timestamp": "2026-05-28T12:57:59.683685"
+  },
+  {
+    "id": 7,
+    "feedback_text": "I dont understand anything in this new course",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-05-28T12:58:38.289770"
+  },
+  {
+    "id": 8,
+    "feedback_text": "I want to learn everything taught by the new teacher",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-06-01T22:57:01.658497"
+  },
+  {
+    "id": 9,
+    "feedback_text": "The course is terrible, I hate it",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-06-01T23:00:31.594967"
+  },
+  {
+    "id": 10,
+    "feedback_text": "The course is terrible, I hate it",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-06-01T23:01:12.489816"
+  },
+  {
+    "id": 11,
+    "feedback_text": "Teachers are bad people",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-06-02T00:10:33.773297"
+  },
+  {
+    "id": 12,
+    "feedback_text": "i love our new lecturer",
+    "sentiment": 2,
+    "sentiment_label": "Positive",
+    "timestamp": "2026-06-02T00:12:40.105070"
+  },
+  {
+    "id": 13,
+    "feedback_text": "I hate this lecturer",
+    "sentiment": 0,
+    "sentiment_label": "Negative",
+    "timestamp": "2026-06-02T00:12:54.019171"
+  },
+  {
+    "id": 14,
+    "feedback_text": "The lecturer explains everything well",
+    "sentiment": 2,
+    "sentiment_label": "Positive",
+    "timestamp": "2026-06-02T00:26:01.279163"
+  },
+  {
+    "id": 15,
+    "feedback_text": "the lecturer is not professional",
+    "sentiment": 0,
+    "sentiment_label": "Negative",
+    "timestamp": "2026-06-02T00:26:27.204914"
+  },
+  {
+    "id": 16,
+    "feedback_text": "i dont understand little",
+    "sentiment": 0,
+    "sentiment_label": "Negative",
+    "timestamp": "2026-06-02T00:27:23.446639"
+  },
+  {
+    "id": 17,
+    "feedback_text": "The course is okay",
+    "sentiment": 1,
+    "sentiment_label": "Neutral",
+    "timestamp": "2026-06-02T00:28:03.026450"
+  },
+  {
+    "id": 18,
+    "feedback_text": "the lecturer teaches badly",
+    "sentiment": 0,
+    "sentiment_label": "Negative",
+    "timestamp": "2026-06-02T10:13:05.511977"
+  },
+  {
+    "id": 19,
+    "feedback_text": "the lecturer teaches badly",
+    "sentiment": 0,
+    "sentiment_label": "Negative",
+    "timestamp": "2026-06-02T10:13:09.194408"
+  }
+]
